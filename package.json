@@ -1,0 +1,20 @@
+{
+  "name": "gh-300-gh-600-trainer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Free, unofficial trainer for the GitHub GH-300 and GH-600 exams",
+  "license": "MIT",
+  "author": "\u00c7elik G\u00fcm\u00fc\u015fda\u011f <celikgumusdag@gmail.com>",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "test": "node --test tests/*.test.js",
+    "test:e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1"
+  }
+}

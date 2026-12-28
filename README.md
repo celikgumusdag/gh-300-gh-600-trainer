@@ -56,7 +56,7 @@
 
 ### How the questions are made
 
-They are original, written with the help of AI and checked by automated tests for structure, not by an independent expert. These products change quickly, so check anything important against the official documentation. Found a mistake? [Open an issue](https://github.com/celikgumusdag/gh-300-gh-600-trainer/issues).
+They are original, written with the help of AI and checked by automated tests for structure, not by an independent expert. These products change quickly, so check anything important against the official documentation. Once a month a workflow compares the official pages behind the questions with the month before and opens an issue when one changed. Found a mistake? [Open an issue](https://github.com/celikgumusdag/gh-300-gh-600-trainer/issues).
 
 ## Local development
 
@@ -99,7 +99,7 @@ app/
 ├── fonts/      # Red Hat Display and Text (OFL)
 ├── icons/      # App icons
 └── sw.js       # Offline copy
-scripts/        # Local server, badges
+scripts/        # Local server, badges, freshness check
 tests/          # Unit tests, and Playwright in e2e/
 ```
 

@@ -17,6 +17,10 @@ Open an issue with the first words of the question, the answer you expect and th
 - The right answer should not stand out by its length, and each reason is a real sentence. The tests check both.
 - Point to official documentation with a source from `app/js/data/sources.js`.
 
+## Official pages change
+
+The Freshness workflow opens an issue when a study guide or a source page changed. Check the questions and notes that use it, then close the issue. You can also start it by hand under **Actions**.
+
 ## Where things go
 
 - Rules for exams, scoring and review belong in `app/js/engine.js` and must not touch the DOM. Add a unit test.

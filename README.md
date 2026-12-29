@@ -108,3 +108,11 @@ tests/          # Unit tests, and Playwright in e2e/
 This is an unofficial study aid. It is not affiliated with, endorsed or sponsored by GitHub or Microsoft. GitHub, GitHub Copilot and Microsoft are trademarks of their owners.
 
 All questions are original and written with the help of AI. They are not real exam questions and were not reviewed by an independent expert. The products and exam outlines change often, so answers can go out of date. A good score here does not guarantee that you pass the exam. The app is provided as is, without any warranty.
+
+## Support
+
+<p align="center">Finding this useful? You can support its development.</p>
+
+<p align="center">
+  <a href="https://github.com/sponsors/celikgumusdag"><img src="docs/sponsor.svg" alt="Sponsor me" width="180"></a>
+</p>
